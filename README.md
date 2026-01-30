@@ -6,6 +6,8 @@ This site lists the symbols included in [Nerd Fonts](https://www.nerdfonts.com/)
 
 It was created to easily search for symbols when dealing with systems that have Nerd Font installed.
 
+![](documents/images/screenshot.png)
+
 # About Nerd Fonts
 
 These are fonts distributed at [nerdfonts.com](https://www.nerdfonts.com/).
